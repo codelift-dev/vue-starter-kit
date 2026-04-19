@@ -8,6 +8,27 @@ Inertia allows you to build modern, single-page Vue applications using classic s
 
 This Vue starter kit utilizes Vue 3 and the Composition API, TypeScript, Tailwind, and the [shadcn-vue](https://www.shadcn-vue.com) component library.
 
+## Setup
+
+On a fresh clone, run Composer **before** Node:
+
+```
+composer install
+cp .env.example .env
+php artisan key:generate
+touch database/database.sqlite
+php artisan migrate
+npm install
+npm run build
+php artisan test
+```
+
+The Vite build relies on `@laravel/vite-plugin-wayfinder`, which shells out to
+`php artisan wayfinder:generate` to regenerate route types. Running `npm run build`
+before `composer install` fails with an opaque
+`require(vendor/autoload.php): Failed to open stream` error from the Artisan bootstrap,
+because `artisan` cannot boot without Composer dependencies in place.
+
 ## Official Documentation
 
 Documentation for all Laravel starter kits can be found on the [Laravel website](https://laravel.com/docs/starter-kits).
