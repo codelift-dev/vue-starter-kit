@@ -1,5 +1,16 @@
 # Laravel + Vue Starter Kit
 
+> **CodeLift production-hardened fork.** This branch carries Docker-verified
+> production-hardening improvements on top of the official starter kit. The
+> full verification log, the rationale for every commit, and the before/after
+> diff are documented at:
+>
+> **https://codelift.lb-product.com/en/articles/laravel-vue-starter-kit-hardening**
+> （日本語: https://codelift.lb-product.com/ja/articles/laravel-vue-starter-kit-hardening ）
+>
+> CodeLift verifies official sample code in Docker and publishes the improved
+> forks — see [codelift.lb-product.com](https://codelift.lb-product.com).
+
 ## Introduction
 
 Our Vue starter kit provides a robust, modern starting point for building Laravel applications with a Vue frontend using [Inertia](https://inertiajs.com).
